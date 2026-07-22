@@ -1,13 +1,23 @@
  💫 Hi 👋, I'm Nurhasan Khan
 **A passionate Computer Science Student from India**
 
-Email Me 👉 ✉️ **nkhan724412@gmail.com** For Collaboration/Project or Anything Else. 😊😊
+☕ Java Developer
+🚀 Aspiring Backend Developer
 
-- 🔭 **I’m currently Pursing BCA:** Acharya Bangalore B-School
-- 🌱 **I’m currently learning:** Backend using java and Spring Boot || Data Structures and Algorithm
+Currently learning
+• DSA
+• Spring Framework
+• Spring Boot
+• Hibernate
+• MySQL
+
+I enjoy solving algorithmic problems and building backend applications with Java.
+
+🎯 Goal:
+Become a Backend Developer before graduating.
+
 - 📫 **How to reach me:** nkhan724412@gmail.com
 - 😄 **Pronouns:** He/Him
-
   
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ftw_noor) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/nurhasankhan) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/FTWnoor) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:nkhan724412@gmail.com)
