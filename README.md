@@ -6,8 +6,7 @@
 
 Currently learning
 • DSA
-• Spring Framework
-• Spring Boot
+• Java
 • Hibernate
 • MySQL
 
