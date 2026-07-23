@@ -30,7 +30,7 @@ Become a Backend Developer before graduating.
 # 💻 Tech Stack:
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
 # 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Nurhasan-khan&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
+![](https://github-readme-stats.shion.dev/api?username=Nurhasan-khan&theme=dark&hide_border=false&include_all_commits=true&count_private=false&cache_seconds=21600)<br/>
 ![](https://streak-stats.demolab.com?user=Nurhasan-khan&theme=dark&hide_border=false&cache_seconds=3600)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Nurhasan-khan&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
