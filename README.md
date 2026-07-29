@@ -29,24 +29,34 @@ Become a Backend Developer before graduating.
 
 # 💻 Tech Stack:
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-## 📊 GitHub Statistics
+## 📊 GitHub Analytics
 
 <p align="center">
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Nurhasan-khan&theme=github_dark"/>
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Nurhasan-khan&theme=github_dark"/>
 </p>
 
-<p align="center">
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Nurhasan-khan&theme=github_dark"/>
-<img width="48%" src="https://www.githero.dev/api/widget/Nurhasan-khan?style=animated&theme=dark"/>
-</p>
+<table align="center">
+<tr>
+<td align="center" width="50%">
+
+### 💻 Most Used Language
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Nurhasan-khan&theme=github_dark"/>
+
+</td>
+
+<td align="center" width="50%">
+
+### 🔥 GitHub Streak
+
+<img src="https://www.githero.dev/api/widget/Nurhasan-khan?style=animated&theme=dark"/>
+
+</td>
+</tr>
+</table>
 
 <p align="center">
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Nurhasan-khan&theme=github_dark"/>
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Nurhasan-khan&theme=github_dark"/>
-</p>
-
-<p align="center">
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Nurhasan-khan&theme=tokyo-night"/>
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Nurhasan-khan&theme=tokyo-night&hide_border=true"/>
 </p>
 
 ### ✍️ Random Dev Quote
